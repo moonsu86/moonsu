@@ -224,11 +224,11 @@
     <td align="center"><b>DB / PPT</b></td>
   </tr>
   <tr>
-    <td align="center">기획서 작성<br>요구사항 정의서 작성<br>플로우 차트 작성<br>시스템 테스트</td>
+    <td align="center">백엔드 기능 구현<br>DB요구사항 분석서 작성<br>테이블 명세서 작성<br>MySQL DB 연동</td>
     <td align="center">웹 화면 설계<br>시연 영상 편집<br>프로젝트 문서 작성<br>시스템 테스트</td>
-    <td align="center">백엔드 기능 구현<br>자료 크롤링<br>MySQL DB 연동<br>DB 연동 테스트</td>
-    <td align="center">IoT 회로 설계<br>센서 기능 구현<br>회로도 제작<br>화면 설계서 작성</td>
-    <td align="center">DB 요구사항 분석서 작성<br>테이블 명세서 작성<br>발표 PPT 제작<br>문서 최종 점검</td>
+    <td align="center">화면 설계서 작성<br>자료 크롤링<br>PPT 발표 제작<br>시스템 테스트</td>
+    <td align="center">IoT 회로 설계<br>센서 기능 구현<br>DB연동 테스트<br>시스템 테스트</td>
+    <td align="center">센서 기능 구현 <br>실험 데이터 수집<br>시스템 테스트<br>프로젝트 문서 작성</td>
   </tr>
   <tr>
     <td align="center"><a href="" target="_blank">github</a></td>
