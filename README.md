@@ -99,11 +99,6 @@
 
 <br>
 
-## 📌 서비스 흐름도
-
-<img width="792" height="442" alt="image" src="https://github.com/user-attachments/assets/33c5f735-5dc2-4e2e-a305-cf2a866b9949" />
-
-
 ### 서비스 흐름
 
 <img width="1245" height="622" alt="image" src="https://github.com/user-attachments/assets/d820afc8-4e8c-4e6c-b8a2-ff746bef72a3" />
